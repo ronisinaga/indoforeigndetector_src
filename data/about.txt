@@ -1,0 +1,3 @@
+Aplikasi ini akan mencari bahasa asing dan ketika menemukannya aplikasi akan mengubahnya menjadi italic secara otomatis. Filter pencarian kata dilakukan dengan mengkombinasikan rule-based lexical filtering (KBBI + Kustom bahasa indonesia + stemming Sastrawi) dan statistical language identification (FastText n-gram embedding) untuk mendeteksi token non-Bahasa Indonesia pada dokumen Word dan mengubahnya menjadi italic secara otomatis.
+
+Aplikasi dibangun dengan arsitektur modular yang terdiri dari modul antarmuka (UI), modul pemrosesan bahasa (NLP), dan modul data (Kustom bahasa indonesia, KBBI, Sastrawi dan model FastText). Sistem dikemas menjadi aplikasi desktop lintas platform.
